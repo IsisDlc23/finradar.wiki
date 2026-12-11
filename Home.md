@@ -1,5 +1,5 @@
-
 FinRadar Panamá S.A.
+
 Este proyecto está enfocado en el procesamiento, almacenamiento y análisis de transacciones financieras para identificar patrones, segmentar clientes y detectar posibles casos de fraude.
 
 Secciones de la Wiki
