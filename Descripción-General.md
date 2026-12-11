@@ -1,4 +1,4 @@
-# Descripción General — FinRadar Panamá S.A.
+# FinRadar Panamá S.A.
 
 **FinRadar Panamá S.A.** es una solución de ingeniería y análisis de datos desarrollada en Python y MongoDB para el procesamiento, almacenamiento y evaluación de grandes volúmenes de transacciones financieras.
 
